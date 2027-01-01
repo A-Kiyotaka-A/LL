@@ -1,0 +1,25 @@
+{
+  "name": "gemini-by-l",
+  "version": "1.0.0",
+  "description": "Full-stack AI chat web application named Gemini (created by L) with server-side Gemini API key, Google Sign-In, SSE streaming, and multimodal input.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node -c server.js && node -c src/store.js && node -c public/app.js"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "google-auth-library": "^9.15.0",
+    "helmet": "^8.0.0",
+    "multer": "^1.4.5-lts.1"
+  },
+  "license": "MIT"
+}
